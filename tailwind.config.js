@@ -10,26 +10,26 @@ export default {
         brand: {
           50: '#f0f9ff',
           100: '#e0f2fe',
-          500: '#2563eb', // Standard blue-600
-          600: '#1d4ed8', 
-          DEFAULT: '#2563eb',
+          500: '#0ea5e9',
+          600: '#0284c7',
+          DEFAULT: '#0ea5e9',
         },
         slate: {
           800: '#1e293b',
           900: '#0f172a',
         },
         custom: {
-          bg: '#f8f9fa', // Light gray background
+          bg: '#f8f9fa',
         }
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
-        heading: ['Inter', 'sans-serif'],
+        heading: ['Poppins', 'sans-serif'],
       },
       borderRadius: {
         'figma-sm': '4px',
         'figma-md': '8px',
-        'figma-lg': '12px',
+        'figma-lg': '16px',
       }
     },
   },

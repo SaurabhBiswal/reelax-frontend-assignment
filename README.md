@@ -1,16 +1,30 @@
-# React + Vite
+# Pixel-Perfect React Dashboard Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-fidelity, responsive implementation of the design assignment using React JS and Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+- **Hosted App:** [Link to your Vercel/Netlify Deployment]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack & Key Choices
+- **Build Engine:** Vite (Optimized production asset bundles)
+- **Framework:** React JS (Modular component tree)
+- **Styling:** Tailwind CSS (Enforces utility-first, precise design tokens)
+- **Icons:** Lucide React
 
-## React Compiler
+## ⚙️ How to Run Locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/SaurabhBiswal/reelax-frontend-assignment.git
+   cd figma-assignment
+   ```
 
-## Expanding the ESLint configuration
+2. **Install necessary dependencies:**
+   ```bash
+   npm install
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. **Start the local development server:**
+   ```bash
+   npm run dev
+   ```
