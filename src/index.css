@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-custom-bg text-slate-900 font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-brand-500 {
+    color: #2563eb;
+  }
+  .bg-brand-500 {
+    background-color: #2563eb;
+  }
+}
